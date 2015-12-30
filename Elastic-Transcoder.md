@@ -1,0 +1,1 @@
+This guide focuses on the AWS SDK for Smalltalk for Amazon Elastic Transcoder.

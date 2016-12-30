@@ -4,4 +4,4 @@ Welcome to the aws-sdk-smalltalk wiki!
 - [DynamoDB (coming soon)](DynamoDB)
 - [S3](S3)
 - [ElasticTranscoder](Elastic Transcoder)
--[STS(AWS Security Token Service)](STS)
+- [STS(AWS Security Token Service)](STS)

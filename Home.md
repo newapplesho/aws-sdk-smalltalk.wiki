@@ -5,3 +5,4 @@ Welcome to the aws-sdk-smalltalk wiki!
 - [S3](S3)
 - [ElasticTranscoder](Elastic Transcoder)
 - [STS(AWS Security Token Service)](STS)
+- [CloudFront](CloudFront)

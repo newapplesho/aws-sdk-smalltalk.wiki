@@ -1,3 +1,6 @@
+This guide focuses on the AWS SDK for Smalltalk for [Amazon CloudFront](http://docs.aws.amazon.com/cloudfront/latest/APIReference/Welcome.html).
+
+
 # Setup
 
 ```smalltalk

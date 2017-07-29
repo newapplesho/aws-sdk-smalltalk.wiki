@@ -1,6 +1,6 @@
 Welcome to the aws-sdk-smalltalk wiki!
 
-# Load Map
+# Future
 - Change from JSON to GeoJSON
 
 # How to use

@@ -1,7 +1,5 @@
 Welcome to the aws-sdk-smalltalk wiki!
 
-# Future
-- Change from JSON to GeoJSON
 
 # How to use
 - [DynamoDB (coming soon)](DynamoDB)
